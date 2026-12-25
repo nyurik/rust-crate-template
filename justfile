@@ -54,7 +54,6 @@ ci-test-msrv-with-toolchain:
 # Clean all build artifacts
 clean:
     cargo clean
-    rm -f Cargo.lock
 
 # Run cargo clippy to lint the code
 clippy *args:
