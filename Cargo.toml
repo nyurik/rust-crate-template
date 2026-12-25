@@ -1,3 +1,5 @@
+[workspace]
+
 [package]
 name = "rust-crate-template"
 version = "0.1.0"
@@ -9,8 +11,6 @@ license = "MIT OR Apache-2.0"
 keywords = ["template"]
 categories = ["development-tools"]
 rust-version = "1.71"
-
-[workspace]
 
 [dependencies]
 
