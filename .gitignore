@@ -1,9 +1,9 @@
-*.bak
+**/*.bak
+**/*.rs.bk
 *.iml
 *.pdb
 *.proptest-regressions
 *.pyc
-*.rs.bk
 .DS_Store
 .claude/worktrees/
 .envrc
