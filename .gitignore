@@ -5,6 +5,7 @@
 *.proptest-regressions
 *.pyc
 .DS_Store
+.claude/worktrees/
 .envrc
 .idea/
 .pytest_cache/
@@ -22,6 +23,3 @@ target/
 temp/
 tmp/
 venv/
-
-# This is a library, so the lock file is not committed.
-Cargo.lock
