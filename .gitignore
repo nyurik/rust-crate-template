@@ -1,10 +1,11 @@
-**/*.bak
-**/*.rs.bk
+*.bak
 *.iml
 *.pdb
 *.proptest-regressions
 *.pyc
+*.rs.bk
 .DS_Store
+.claude/worktrees/
 .envrc
 .idea/
 .pytest_cache/
